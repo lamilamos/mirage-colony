@@ -2,3 +2,4 @@
 
 - 2026-04-19: add initial project scaffold
 - 2026-04-19: bump dependency versions
+- 2026-04-19: add pinata upload helper
