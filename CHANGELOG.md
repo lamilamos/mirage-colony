@@ -6,3 +6,4 @@
 - 2026-04-20: optimize tokenURI loop
 - 2026-04-20: add CI workflow
 - 2026-04-29: improve error handling in deploy script
+- 2026-04-29: tweak gas limits in config
