@@ -8,3 +8,4 @@
 - 2026-04-29: improve error handling in deploy script
 - 2026-04-29: tweak gas limits in config
 - 2026-05-01: document deployment steps
+- 2026-05-04: add batch mint support
